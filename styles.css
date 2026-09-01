@@ -2,36 +2,55 @@ body {
     margin: 0;
     padding: 0;
 }
+
+.color1{color:#E4D5B7;}
+.color2{color:#C9B79C;}
+.color3{color:#A78A7F;}
+.color4{color:#6E5B5B;}
+.color5{color:#3F3A3A;}
+
+
 .background {
-    background-color: rgb(71, 71, 71);
+    background-color: #e6e6e6;
     display: flex;
     justify-content: center;
     align-items: center;
     flex-direction: row;
 }
+
 .text{
-    color: rgb(255, 153, 0);
+    color: #E4D5B7;
     text-align: center;
     font-family: 'Courier New', Courier, monospace;
     font-size: 20px;
 }
 .container {
-    background-color: rgb(104, 104, 104);
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    align-items: center;
-    margin: 50px;
-}
-.headerText {
-    font-size: 50px;
-    font-weight: bold;
-}
-.container2 {
-    background-color: rgb(117, 117, 117);
+    background-color: #3F3A3A;
     display: flex;
     flex-direction: column;
     justify-content: center;
     align-items: center;
     margin: 25px;
+    padding: 25px;
+}
+.headerText {
+    font-size: 50px;
+    font-weight: bold;
+}
+.subheaderText {
+    font-size: 40px;
+    font-weight: bold;
+}
+.bigText {
+    font-size: 25px;
+    font-weight: semi-bold;
+}
+.container2 {
+    background-color: #6E5B5B;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin: 15px;
+    padding: 20px;
 }
