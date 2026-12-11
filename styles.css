@@ -1,6 +1,12 @@
 body {
     margin: 0;
     padding: 0;
+    background-color: #e6e6e6;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    overflow-x: hidden;
 }
 
 .color1{color:#E4D5B7;}
@@ -10,29 +16,118 @@ body {
 .color5{color:#3F3A3A;}
 
 
-.background {
-    background-color: #e6e6e6;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    flex-direction: row;
-}
-
 .text{
-    color: #E4D5B7;
+    color: #3F3A3A;
     text-align: center;
     font-family: 'Courier New', Courier, monospace;
     font-size: 20px;
 }
-.container {
-    background-color: #3F3A3A;
+
+
+
+.header {
+    width: 100%;
+    /* position: sticky;
+    top: 0; */
+    background-color: #E4D5B7;
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-end;
+    align-items: baseline;
+    border: 1px solid #ff0000;  
+}
+
+.header-items{
+    padding: 25px;
+    border: 1px solid #ff0000;
+
+}
+ .header-items a{
+    text-decoration: none;
+    color: #3F3A3A;
+    font-size: 20px;
+    font-family: 'Courier New', Courier, monospace;
+}
+.header-items a:hover{
+    color: #6E5B5B;
+} 
+
+
+.main {
+    width: 100%;
+    flex: 1;
+    flex-direction: column;
+    justify-content: start;
+    align-items: center;
+    border: 1px solid #ff0000;
+
+}
+.submain {
+    height: 100vh;
+    border: 1px solid #ff0000;
+}
+.main-nameis {
+    border: 1px solid #ff0000;
+    align-items: center;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    background-color: #383C3D
+}
+
+.main-aboutme {
     display: flex;
     flex-direction: column;
     justify-content: center;
-    align-items: center;
-    margin: 25px;
-    padding: 25px;
+    align-items: stretch;
+    border: 1px solid #ff0000;
 }
+
+.aboutme-container {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    padding: 20px;
+    border: 1px solid #ff0000;
+}
+
+.aboutme-image {
+    border: 1px solid #ff0000;
+}
+
+.aboutme-text {
+    border: 1px solid #ff0000;
+    text-align: left !important;
+}
+
+.main-portfolio {
+    border: 1px solid #ff0000;
+
+}
+
+
+.main-contact {
+    border: 1px solid #ff0000;
+
+}
+
+.footer{
+    width: 100%;
+    background-color: #E4D5B7;
+    display: flex;
+    flex: 1;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+
+    border: 1px solid #ff0000;
+
+}
+
+
+
 .headerText {
     font-size: 50px;
     font-weight: bold;
@@ -44,13 +139,4 @@ body {
 .bigText {
     font-size: 25px;
     font-weight: semi-bold;
-}
-.container2 {
-    background-color: #6E5B5B;
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    align-items: center;
-    margin: 15px;
-    padding: 20px;
 }

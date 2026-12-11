@@ -3,93 +3,69 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>GameDev Portfolio</title>
     <link rel="stylesheet" href="styles.css">
 </head>
-<body class="background text">
-    <div class="container">
-        <h1 class="headerText">
-            Hello there!
-        </h1>
-        <p class="bigText">
-            My name is Alejandro Vílchez and I am a <span style="font-weight: bold;">game developer</span>. Here you will find information about my projects and links to my sites.
-        </p>
-        <div class="container2">
-            <h2 class="subheaderText">
-                About me
-            </h2>
-            <p>
-                Currently, I am enrolled in a <span style="font-weight: bold;">Game Design and Development</span> Master's program at 
-                <span style="font-weight: bold;">Universitat Oberta de Catalunya</span> with the sole objective of becoming a professional game developer. 
-                <br>
-                <br>I am also currently employed as an <span style="font-weight: bold;">IT technician</span> at 
-                <span style="font-weight: bold;">Viladecans City Council</span>, where I am working on automatization and optimization of internal processes.
-            </p>
-        </div>
-        <div class="container2">
-            <h2 class="subheaderText">
-                Projects
-            </h2>
-            <p>
-                Focusing mainly on <span style="font-weight: bold;">Unity</span>, I have been working on several projects, both personal and academic. 
-                Some of them are still in development, while others are already finished and available for download.
-                <br>
-                <br> <span style="font-weight: bold; font-size: 30px;">Games:</span>
-                <br>
-                <li>Game 1</li>
-                <li>Game 2</li>
-                <br> <span style="font-weight: bold; font-size: 30px;">3D Models:</span>
-                <br>
-                <li>3D Model 1</li>
-                <li>3D Model 2</li>
-                <br> <span style="font-weight: bold; font-size: 30px;">Animations:</span>
-                <br>
-                <li>Animation 1</li>
-                <li>Animation 2</li>
+<body class="text">
 
-                <br>In addition, I have also been trying my hand at <span style="font-weight: bold;">Unreal Engine</span> for other projects.
-            </p>
+    <header class="header">
+        <div class="header-items" style="flex:1; text-align: left;">
+            <a href="#mynameis">Alejandro Vilchez</a>
         </div>
-        <div class="container2">
-            <h2 class="subheaderText">
-                Other sites
-            </h2>
-            <p>
-                Lorem ipsum dolor sit amet consectetur adipisicing elit. Quisquam, quod. Lorem ipsum dolor sit amet consectetur adipisicing elit. Quisquam, quod.
-            </p>
+        <div class="header-items">
+            <a href="#aboutme">About Me</a>
+        </div>
+        <div class="header-items">
+            <a href="#portfolio">Portfolio</a>
+        </div>
+        <div class="header-items">
+            <a href="#contact">Contact</a>
+        </div>
+    </header>
+
+    <div class="main">
+        <div class="submain main-nameis" id="mynameis">
+            <video autoplay muted>
+                <source src="assets/sample_video.mp4" type="video/mp4">
+                Your browser does not support the video tag.
+            </video>
+        </div>
+
+        <div class="submain main-aboutme" id="aboutme">
+            <p>About me</p>
+            <div class="aboutme-container">
+                <div class="aboutme-image" style="flex: 1;">
+                    <video autoplay muted>
+                        <source src="assets/sample_video.mp4" type="video/mp4">
+                Your browser does not support the video tag.
+                    </video>
+                </div>
+                <div class="aboutme-content"">
+                    <p>Hello! My name is Alejandro Vilchez, and I am a passionate game developer with a strong background in programming and design. I have experience working on various game projects, from indie games to larger-scale productions. My skills include C++, Unity, Unreal Engine, and 3D modeling. I am always eager to learn new technologies and improve my craft. In my free time, I enjoy playing games, exploring new game mechanics, and collaborating with other developers to create engaging experiences.</p>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="submain main-portfolio" id="portfolio">
+            <p>Portfolio</p>
+            <video autoplay muted>
+                <source src="assets/sample_video.mp4" type="video/mp4">
+                Your browser does not support the video tag.
+            </video>
+        </div>
+
+        <div class="submain main-contact" id="contact">
+            <p>Contact</p>
+            <video autoplay muted>
+                <source src="assets/sample_video.mp4" type="video/mp4">
+                Your browser does not support the video tag.
+            </video>
         </div>
     </div>
-    <div class="container">
-        <h1 class="headerText">
-            ¡Buenas!
-        </h1>
-        <p class="bigText">
-            Me llamo Alejandro Vílchez y soy <span style="font-weight: bold;">desarrollador de videojuegos</span>. Aquí encontrarás información sobre mis proyectos y enlaces a mis sitios de interés.
-        </p>
-        <div class="container2">
-            <h2 class="subheaderText">
-                Sobre mí
-            </h2>
-            <p>
-                Lorem ipsum dolor sit amet consectetur adipisicing elit. Quisquam, quod. Lorem ipsum dolor sit amet consectetur adipisicing elit. Quisquam, quod.
-            </p>
-        </div>
-        <div class="container2">
-            <h2 class="subheaderText">
-                Proyectos
-            </h2>
-            <p>
-                Lorem ipsum dolor sit amet consectetur adipisicing elit. Quisquam, quod. Lorem ipsum dolor sit amet consectetur adipisicing elit. Quisquam, quod.
-            </p>
-        </div>
-        <div class="container2">
-            <h2 class="subheaderText">
-                Otras páginas
-            </h2>
-            <p>
-                Lorem ipsum dolor sit amet consectetur adipisicing elit. Quisquam, quod. Lorem ipsum dolor sit amet consectetur adipisicing elit. Quisquam, quod.
-            </p>
-        </div>
+
+    <div class="footer">
+        <p>&copy; 2026  Alejandro Vilchez. All rights reserved.</p>
     </div>
 </body>
 </html>
