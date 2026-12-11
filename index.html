@@ -24,43 +24,159 @@
     </header>
 
     <div class="main">
-        <div class="submain main-nameis" id="mynameis">
+        <!-- <div class="submain main-nameis" id="mynameis">
             <video autoplay muted>
                 <source src="assets/sample_video.mp4" type="video/mp4">
                 Your browser does not support the video tag.
             </video>
-        </div>
+        </div> -->
 
         <div class="submain main-aboutme" id="aboutme">
-            <p>About me</p>
+            <p class="headerText">About me</p>
             <div class="aboutme-container">
-                <div class="aboutme-image" style="flex: 1;">
-                    <video autoplay muted>
-                        <source src="assets/sample_video.mp4" type="video/mp4">
-                Your browser does not support the video tag.
-                    </video>
+                <div class="aboutme-image">
+                    <img src="assets/foto-linkedin.png" alt="Profile Image">
                 </div>
-                <div class="aboutme-content"">
-                    <p>Hello! My name is Alejandro Vilchez, and I am a passionate game developer with a strong background in programming and design. I have experience working on various game projects, from indie games to larger-scale productions. My skills include C++, Unity, Unreal Engine, and 3D modeling. I am always eager to learn new technologies and improve my craft. In my free time, I enjoy playing games, exploring new game mechanics, and collaborating with other developers to create engaging experiences.</p>
+                <div class="aboutme-text">
+                    <p class="bigText">
+                        Hello! My name is Alejandro Vilchez, and I am a passionate 
+                        game developer with a strong background in programming and design. 
+                        I have worked on various game projects, participating 
+                        in both the creative process and in the development side, including 
+                        also the character modeling and animation. 
+                        <br>
+                        <br>
+                        I'm currently enrolled in a Game Development master's degree at the 
+                        Open University of Catalonia (UOC), refining my skills in designing games,
+                        UX/UI, levels and 3D characters, as well as enhancing my knowledge in 
+                        C#.
+                        <br>
+                        <br>
+                        I am always eager to learn new technologies and improve my craft. 
+                        In my free time, I enjoy playing games, exploring new game mechanics, 
+                        and experimenting with different design concepts.
+                    </p>
                 </div>
             </div>
 
         </div>
 
         <div class="submain main-portfolio" id="portfolio">
-            <p>Portfolio</p>
-            <video autoplay muted>
-                <source src="assets/sample_video.mp4" type="video/mp4">
-                Your browser does not support the video tag.
-            </video>
+            <p class="headerText">Portfolio</p>
+            <div class="portfolio-container">
+                <div class="portfolio-image">
+                    <img src="assets/CyberRun.gif" alt="CyberRun">
+                </div> 
+                <div class="portfolio-text">
+                    <p class="subheaderText">
+                        CyberRun: Edge Punkers
+                    </p>
+                    <p class="bigText">
+                        2D Action platformer made in Unity for an academic project. 
+                        The levels were designed using the Tilemap editor focusing on an horizontal gameplay experience.
+                        Features implemented include: player movement, combat mechanics, enemy AI, and level progression.
+                        There are also some visual effects and animations to enhance the overall experience.
+                        
+                        It has a complete menu system with a main menu, pause menu, and game over screen. It also
+                        includes a configuration menu for the audio settings, which were implemented with an AudioMixer. 
+                        <br/>
+                        <br/>
+                        You can find the repository at: <a href="https://gitlab.com/pec_2d/pr_videojuegocompleto" target="_blank">GitLab</a>.
+                    </p>
+                </div>  
+            </div>
+            <div class="portfolio-container">
+                <div class="portfolio-image">
+                    <img src="assets/MechanicRobot.gif" alt="MechanicRobot">
+                </div> 
+                <div class="portfolio-text">
+                    <p class="subheaderText">
+                        The Mechanic
+                    </p>
+                    <p class="bigText">
+                        3D character model made in Maya for an academic project.
+                        The design was inspired by Gundam's Zaku II, and it is 
+                        intended to have a friendlier appearance.
+                        <br />
+                        It was first sketched in Krita, then modeled in Maya, later textured in Krita again... 
+                        and finally rigged in Maya (again).
+                        <br />
+                        <br />
+                        You can find the render at: <a href="https://skfb.ly/pQVTJ" target="_blank">Sketchfab</a>.
+                    </p>
+                </div>  
+            </div>
+            <div class="portfolio-container">
+                <div class="portfolio-image">
+                    <img src="assets/ZombieInvasion.gif" alt="ZombieInvasion">
+                </div> 
+                <div class="portfolio-text">
+                    <p class="subheaderText">
+                        Zombie Invasion
+                    </p>
+                    <p class="bigText">
+                        3rd person shooter game made in Unity for an academic project.
+                        The scenario has day cycles and different sources of light. 
+                        The characters have a complete set of animations for movement, combat, and idle states.
+                        The game features a weapon system with different types of guns, each with its own unique 
+                        characteristics and behaviors. 
+                        Items to restore health and ammo can be found throughout the level or be dropped by enemies.
+                        <br />
+                        It has a complete menu system with a main menu, pause menu, and game over screen. It also 
+                        includes a configuration menu for the audio settings.
+                        <br />
+                        <br />
+                        You can find the repository at: <a href="https://gitlab.com/pec_3d/JuegoPlataformas3D" target="_blank">GitLab</a>.
+                    </p>
+                </div>  
+            </div>
         </div>
 
         <div class="submain main-contact" id="contact">
-            <p>Contact</p>
-            <video autoplay muted>
-                <source src="assets/sample_video.mp4" type="video/mp4">
-                Your browser does not support the video tag.
-            </video>
+            <p class="headerText">Contact</p>
+            <div class="contact-container">
+                <!-- <div class="contact-image">
+                    <img src="assets/foto-linkedin.png" alt="Profile Image">
+                </div> -->
+                <div class="contact-text">
+                    <!-- <p class="subheaderText">
+                        Get in Touch
+                    </p> -->
+                    <div class="bigText" style="text-align: center;">
+                        <p style="font-size:30px;margin-top:-50px;">
+                        Feel free to reach out to me for any inquiries or opportunities!
+                        </p>
+                        <div>
+                            <img id="email" src="https://static.wikia.nocookie.net/logopedia/images/c/ca/Gmail2026.svg/revision/latest?cb=20260519214227" style="height:auto;width:20px;display:inline" alt="Email icon" />
+                            <a href="mailto:alejovilchez01@gmail.com">alejovilchez01@gmail.com</a>
+                        </div>
+                        <br />
+                        <div>
+                            <img id="linkedin" src="https://upload.wikimedia.org/wikipedia/commons/c/ca/LinkedIn_logo_initials.png" style="height:auto;width:20px;display:inline" alt="Linkedin icon" />
+                            <a href="https://www.linkedin.com/in/alejandro-vilchez-dev/" target="_blank">linkedin.com/in/alejandrovilchez</a>
+                        </div>
+                        <br />
+                        <p class="subheaderText" style="text-align: center;">
+                            Other links of interest:
+                        </p>
+                        <div>
+                            <img id="github" src="https://upload.wikimedia.org/wikipedia/commons/9/91/Octicons-mark-github.svg" style="height:auto;width:20px;display:inline" alt="GitHub icon" />
+                            <a href="https://github.com/alejandroVilchez" target="_blank">github.com/alejandroVilchez</a>
+                        </div>
+                        <br />
+                        <div>
+                            <img id="gitlab" src="assets/gitlab.svg" role="img" style="height:auto;width:20px;display:inline" alt="GitLab icon" />
+                            <a href="https://gitlab.com/avilchezalv" target="_blank">gitlab.com/avilchezalv</a>
+                        </div>
+                        <br />
+                        <div>
+                            <img id="sketchfab" src="assets/box.svg" role="img" style="height:auto;width:20px;display:inline" alt="Sketchfab icon" />
+                            <a href="https://sketchfab.com/alejandroVilchez" target="_blank">sketchfab.com/alejandroVilchez</a>
+                        </div>
+                        <!-- <li>GitHub: <a href="https://github.com/alejandroVilchez" target="_blank">github.com/alejandroVilchez</a></li> -->
+                    </div>
+                </div>
+            </div>
         </div>
     </div>
 
