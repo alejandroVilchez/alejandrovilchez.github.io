@@ -245,17 +245,23 @@ img {
 }
 
 
-@media screen and (max-width: 768px) {
-    .submain {
-        height: auto;
-        min-height: 100vh;
-        padding: 40px 0;
-        scroll-margin-top: 90px;
+@media screen and (max-width: 900px) {
+    *, *::before, *::after {
+        box-sizing: border-box;
+    }
+
+    html, body {
+        width: 100%;
+        max-width: 100%;
+        overflow-x: hidden;
     }
 
     .header {
+        width: 100%;
         flex-wrap: wrap;
         justify-content: center;
+        align-items: center;
+        z-index: 1000;
     }
 
     .header-items {
@@ -263,7 +269,7 @@ img {
     }
 
     .header-items:first-child {
-        flex: 1 1 100% !important;
+        flex: 0 0 100% !important;
         text-align: center !important;
         padding-bottom: 4px;
     }
@@ -272,46 +278,87 @@ img {
         font-size: 16px;
     }
 
+    .main,
+    .submain {
+        width: 100%;
+        height: auto;
+    }
+
+    .submain {
+        padding: 40px 0;
+        scroll-margin-top: 95px;
+    }
+
     .aboutme-container,
     .portfolio-container,
     .contact-container {
+        width: 100%;
         flex-direction: column;
-        padding-left: 6%;
-        padding-right: 6%;
+        align-items: center;
+        gap: 20px;
+        padding: 0 20px;
     }
 
     .portfolio-container {
-        margin-bottom: 45px;
+        margin-bottom: 48px;
     }
 
+    .aboutme-image,
+    .portfolio-image,
     .aboutme-text,
-    .portfolio-text {
+    .portfolio-text,
+    .contact-text {
+        width: 100%;
         padding-left: 0;
+        padding-right: 0;
+    }
+
+    .aboutme-image {
+        text-align: center;
+    }
+
+    .portfolio-image img {
+        width: 100%;
+        max-width: 100%;
+        height: auto;
+        display: block;
     }
 
     .headerText {
         font-size: 32px;
-        margin-bottom: 20px;
+        margin: 0 0 24px 0;
+        padding: 0 16px;
     }
 
     .subheaderText {
         font-size: 24px;
         text-align: center;
+        margin: 12px 0;
     }
 
     .bigText {
-        font-size: 17px;
+        font-size: 16px;
+        line-height: 1.6;
         text-align: left;
-        overflow-wrap: break-word;
+        overflow-wrap: anywhere;
+        word-break: break-word;
     }
 
     .contact-text .bigText p:first-child {
-        font-size: 20px !important;
+        font-size: 18px !important;
         margin-top: 0 !important;
+        margin-bottom: 24px;
+    }
+
+    .contact-text .bigText a {
+        font-size: 15px;
+        overflow-wrap: anywhere;
     }
 
     .footer {
-        padding: 15px;
+        width: 100%;
+        padding: 16px 20px;
         text-align: center;
+        font-size: 14px;
     }
 }
